@@ -1,0 +1,15 @@
+/home/posluhnik/Projects/MusicDownloader/bin/Debug/net10.0/MusicDownloader
+/home/posluhnik/Projects/MusicDownloader/bin/Debug/net10.0/MusicDownloader.deps.json
+/home/posluhnik/Projects/MusicDownloader/bin/Debug/net10.0/MusicDownloader.runtimeconfig.json
+/home/posluhnik/Projects/MusicDownloader/bin/Debug/net10.0/MusicDownloader.dll
+/home/posluhnik/Projects/MusicDownloader/bin/Debug/net10.0/MusicDownloader.pdb
+/home/posluhnik/Projects/MusicDownloader/obj/Debug/net10.0/MusicDownloader.GeneratedMSBuildEditorConfig.editorconfig
+/home/posluhnik/Projects/MusicDownloader/obj/Debug/net10.0/MusicDownloader.AssemblyInfoInputs.cache
+/home/posluhnik/Projects/MusicDownloader/obj/Debug/net10.0/MusicDownloader.AssemblyInfo.cs
+/home/posluhnik/Projects/MusicDownloader/obj/Debug/net10.0/MusicDownloader.csproj.CoreCompileInputs.cache
+/home/posluhnik/Projects/MusicDownloader/obj/Debug/net10.0/MusicDownloader.sourcelink.json
+/home/posluhnik/Projects/MusicDownloader/obj/Debug/net10.0/MusicDownloader.dll
+/home/posluhnik/Projects/MusicDownloader/obj/Debug/net10.0/refint/MusicDownloader.dll
+/home/posluhnik/Projects/MusicDownloader/obj/Debug/net10.0/MusicDownloader.pdb
+/home/posluhnik/Projects/MusicDownloader/obj/Debug/net10.0/MusicDownloader.genruntimeconfig.cache
+/home/posluhnik/Projects/MusicDownloader/obj/Debug/net10.0/ref/MusicDownloader.dll

@@ -2,9 +2,9 @@
 
 string[] urls =
 [
-    "https://soundcloud.com/artist/track1",
-    "https://soundcloud.com/artist/track2",
-    "https://soundcloud.com/artist/track3"
+    "https://soundcloud.com/paczany-paczany/ajletov-poslednyaya-poema",
+    "https://soundcloud.com/neobots/electric-wizard-dopethrone",
+    "https://soundcloud.com/natasolheim/ive-wasted-so-much-time"
 ];
 
 string folder = "./music";
@@ -12,9 +12,18 @@ string folder = "./music";
 foreach (var url in urls)
 {
     var success = await downloader.DownloadAsync(url, folder);
+    
+    Console.WriteLine("-------------------------");
+    Console.WriteLine(url);
 
     if (success)
+    {
         Console.WriteLine("Downloaded successfully");
-    else
+    }
+        
+    else {
         Console.WriteLine("Download failed");
+    }
+    
+    Console.WriteLine("-------------------------");
 }
